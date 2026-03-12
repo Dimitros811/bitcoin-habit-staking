@@ -1,0 +1,16 @@
+{
+  "name": "bitcoin-habit-staking-contracts",
+  "version": "1.0.0",
+  "description": "OP_NET smart contracts for Bitcoin Habit Staking",
+  "scripts": {
+    "build": "asc src/HabitStaking.ts --target release --outFile dist/HabitStaking.wasm --textFile dist/HabitStaking.wat --optimize --runtime stub",
+    "build:debug": "asc src/HabitStaking.ts --target debug --outFile dist/HabitStaking.debug.wasm"
+  },
+  "dependencies": {
+    "@btc-vision/btc-runtime": "^latest"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.27.0",
+    "typescript": "^5.0.0"
+  }
+}

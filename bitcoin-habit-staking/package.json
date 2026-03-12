@@ -1,0 +1,16 @@
+{
+  "name": "bitcoin-habit-staking",
+  "version": "1.0.0",
+  "description": "Bitcoin Habit Staking dApp built on OP_NET",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:contracts": "cd contracts && npm run build",
+    "install:all": "cd frontend && npm install && cd ../contracts && npm install"
+  },
+  "workspaces": [
+    "frontend",
+    "contracts"
+  ]
+}
